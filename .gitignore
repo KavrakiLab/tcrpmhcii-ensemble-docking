@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+data/mhcii_ensembles/
+data/mhcii_models/
+
+src/

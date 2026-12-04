@@ -1,0 +1,27 @@
+name: tcrpmhcii-ensemble-docking
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+  - https://conda.graylab.jhu.edu
+  - schrodinger
+dependencies:
+  - python=3.10
+  - anarci
+  - blast=2.10              # for PANDORA 2.0
+  - muscle=5.1              # for PANDORA 2.0
+  - pymol-open-source
+  - pyrosetta
+  - pip
+  - pip:
+    - biopandas
+    - biopython
+    - DockQ
+    - freesasa
+    - MDAnalysis
+    - numpy==1.26.4
+    - pandas
+    - pdb-tools
+    - requests
+    - torch==1.13.1
+    - tqdm
